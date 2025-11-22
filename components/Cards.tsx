@@ -54,13 +54,13 @@ const y = useSpring(rawY, {
       layout
       className="w-[80%] h-[500px] rounded-2xl shadow-xl overflow-hidden"
     >
-      <div className="p-10">
+      <div className="p-4 md:p-10">
         <div className="flex justify-between">
-          <div className="w-1/2">
-            <h1 className="text-white font-black text-4xl">{title}</h1>
+          <div className="w-[80%]">
+            <h1 className="text-white font-black text-2xl md:text-4xl">{title}</h1>
             <p className="text-gray-400 text-sm mt-4">{description}</p>
           </div>
-          <p className="text-gray-400 text-3xl">({number})</p>
+          <p className="text-gray-400 text-xl md:text-3xl">({number})</p>
         </div>
 
         <div className="flex mt-10 relative">

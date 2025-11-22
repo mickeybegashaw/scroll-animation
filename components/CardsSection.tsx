@@ -12,8 +12,8 @@ const CardsSection = () => {
         whileInView={{opacity:1}}
         transition={{duration:1}}
         className="flex flex-col items-center">
-        <h2 className="text-6xl font-[1000] text-gray-500">What we ship.</h2>
-        <h2 className="text-6xl font-[1000]">Our ways to move fast.</h2>
+        <h2 className="text-4xl md:text-6xl font-[1000] text-gray-500">What we ship.</h2>
+        <h2 className="text-4xl font-[1000]">Our ways to move fast.</h2>
         
         </motion.div>
       {/* Big scroll wrapper */}
